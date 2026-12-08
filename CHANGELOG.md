@@ -4,6 +4,26 @@
 
 For "New Strings", please refer to the reference file for comments/specifics/recommendations regarding usage.
 
+## 26298
+
+New strings:
+
+* '#login-mfa-prompt': 'Please enter MFA code:'
+* '#login-mfa-fail': 'Your MFA code was not accepted.'
+* 'Clone here'
+* 'Clone to contra-reaction'
+* '#warn-lkg-config': 'INVALID CONFIGURATION! Configuration file {0:q} contains an error and could not be loaded. The last-known-good version was loaded instead. Check this file using available syntax-checking tools, correct all errors, and restart. See the Troubleshooting Startup section of the documentation for more help.'
+* 'Restarting Reactor...'
+* 'Loading Reactor UI...'
+* '#context-menu-copy': 'Copy'
+* '#context-menu-paste-before': 'Paste (before)'
+* '#context-menu-paste-after': 'Paste (after)'
+* '#context-menu-delete': 'Delete'
+* '#context-menu-duplicate': 'Duplicate'
+* '#context-menu-options-show': 'Show Options'
+* '#context-menu-options-hide': 'Hide Options'
+* '#auth-ip-blocked': 'IP {0} has been blocked until {1} for excess auth/login fails'
+
 ## 26012
 
 New strings:

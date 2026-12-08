@@ -24,7 +24,7 @@
 # CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 #
 ---
-version: 26012  # Translators: update as YYDDD (DDD=day of year 001-366) as you go. This is YOUR version number.
+version: 26298  # Translators: update as YYDDD (DDD=day of year 001-366) as you go. This is YOUR version number.
 locale: en-US
 description: US English
 author: "Patrick H. Rigney (toggledbits), https://smarthome.community/user/toggledbits"
@@ -35,7 +35,7 @@ maintainer: "Patrick H. Rigney (toggledbits), https://smarthome.community/user/t
 #              versions. Update this value as you apply changes to keep parity with the
 #              US English reference file. Also, use the txtool.js application in the
 #              Reactor install "tools" subdirectory to help you identify differences.
-ref_version: 26012
+ref_version: 26298
 
 # If you contribute your language file to Reactor to be included in builds, this is how
 # your attribution will be shown on the "About" page (plain text only; no HTML).
@@ -153,6 +153,12 @@ strings:
   '#rule-delete-button-delete': 'Delete'  # button label
   '#rule-delete-button-cancel': 'Cancel'  # button label
   '#rule-delete-error': 'An error occurred while deleting the rule.'
+  # Rule import/Export
+  '#ruleset-control-import': 'Import Rule...'
+  '#rule-export': 'Export Rule...'
+  '#rule-export-prompt': 'Copy-paste the entire text below into a plain text editor to save to a file, or paste it directly into the "Import Rule" dialog of another Reactor instance.'
+  '#rule-import-prompt': 'Paste a rule export block into the field below. The rule will be imported into the current Rule Set.'
+  '#rule-import-button-label': 'Import'
   # Rename Rule Set model dialog
   '#ruleset-rename-title': 'Rename Rule Set'
   '#ruleset-rename-button-rename': 'Rename'
@@ -265,6 +271,7 @@ strings:
   # Login Page
   '#login-username-prompt': Username
   '#login-password-prompt': Password
+  '#login-mfa-prompt': "Please enter MFA code:"
   '#login-user-pass-reqd': "Username and password are required."
   '#login-please-wait': "Please wait..."
   '#login-not-permitted': "You do not have permission for this resource."
@@ -273,6 +280,7 @@ strings:
   '#login-goodbye': "You have been logged out."
   '#login-remember-me': "Remember me"
   '#login-button-text': "Log In"
+  '#login-mfa-fail': "Your MFA code was not accepted."
 
   # Rule Editor
   '#ruleedit-triggers-title': 'Triggers'
@@ -624,6 +632,8 @@ strings:
   '#action-desc-request': 'Request HTTP {0} {1:q}{2:"; wait for completion"?#t}'  # method, URL, true=wait
   '#action-desc-shell': 'Shell command: {0:q}{1:" (ignore exit code)"?t}'  # command, true=ignore exit code
   '#action-desc-unrecognized': 'Unrecognized action type {0:q}? {1}'  # action type, data
+  'Clone here': 'Clone here'  # dropdown menu item, clone Rule reaction action
+  'Clone to contra-reaction': 'Clone to contra-reaction' # dropdown menu item, clone Rule reaction action
 
   # Expression Editor
   '#expr-status-no-data': '(no data)'  # status: no data
@@ -842,6 +852,18 @@ strings:
   '#validation-not-real': 'The supplied value is not a real number.'
   '#validation-real-minimum': 'The supplied value must be a real number >= {0:f}'
   '#validation-real-maximum': 'The supplied value must be a real number <= {0:f}'
+  '#warn-lkg-config': >
+    INVALID CONFIGURATION! Configuration file {0:q} contains an error and could not be loaded. The last-known-good version was loaded instead. Check this file using available syntax-checking tools, correct all errors, and restart. See the Troubleshooting Startup section of the documentation for more help.
+  'Restarting Reactor...': 'Restarting Reactor...'
+  'Loading Reactor UI...': 'Loading Reactor UI...'
+  '#context-menu-copy': 'Copy'
+  '#context-menu-paste-before': 'Paste (before)'
+  '#context-menu-paste-after': 'Paste (after)'
+  '#context-menu-delete': 'Delete'
+  '#context-menu-duplicate': 'Duplicate'
+  '#context-menu-options-show': 'Show Options'
+  '#context-menu-options-hide': 'Hide Options'
+  '#auth-ip-blocked': 'IP {0} has been blocked until {1} for excess auth/login fails'  # httpapi alert
 
   # Retired strings; keep for compatibility with older versions of Reactor
   '; save response to {0:q} ({1})': '; save response to {0:q} ({1})'  # 0=varname, 1=rule [RETIRED]
